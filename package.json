@@ -1,0 +1,5 @@
+{
+  "name": "cr-dbt-ext-probe",
+  "private": true,
+  "devDependencies": { "eslint": "^9.0.0" }
+}
